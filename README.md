@@ -4,27 +4,38 @@
 
 ---
 
-### 🎓 Education & Journey
-* **Dip in IT** – Ungku Omar Polytechnic (PUO)
+### Education & Journey
+* **Diploma in IT** – Ungku Omar Polytechnic (PUO)
 * **B.S. in Artificial Intelligence** – University Technology Malaysia (UTM)  
-* **Future Goal:** Master's in Computer Science (Applied AI) @ **University of Malaya (UM)** 
 
 
-### 💻 Technical Skills
+### Technical Skills
 * **Languages:** Python (Mastering), HTML/CSS, JavaScript
 * **AI & Data:** Machine Learning (Beginner), Data Structures & Algorithms
-* **Tools:** Git, GitHub, VS Code, LeetCode (Daily Practice)
+* **Tools:** Git, GitHub, VS Code
 
 
-### 🛠️ Current Focus & Projects
-* 🌱 **Learning:** Deepening my knowledge in **Python** and **Machine Learning** models.
-* 🧩 **Problem Solving:** Actively solving challenges on **LeetCode** to build algorithmic logic.
-* 🚀 **Projects:**
-    * **Portfolio Website:** A personal showcase of my AI journey (Coming Soon).
-    * **To-Do List App:** A Python-based task manager to practice CRUD logic (In Progress).
-    * **Data Scraper:** Researching my first web-scraping project for market trends.
+### Current Focus & Projects
+**Learning:** 
+   * Python for AI Development
+   * Machine Learning Fundamentals
+   * Natural Language Processing (NLP)
+   * API Integration
+   * Data Analysis with Pandas
+**Projects:**
+   * **News Sentiment Engine (In Progress)** – An AI-powered application that retrieves financial news through APIs and analyzes sentiment using Natural Language Processing.
+   * **Portfolio Website (Coming Soon)** – A personal website showcasing my AI projects, technical skills, and learning journey.
+   * **To-Do List App (In Progress)** – A Python-based task manager built to strengthen CRUD operations and programming fundamentals.
+   * **Data Scraper (Planning)** – Exploring web scraping techniques to collect and analyze market trend data.
 
 
-### 📫 Connect with me
+### Current Goals
+   * Build real-world AI projects
+   * Strengthen my Python and Machine Learning skills
+   * Learn modern AI development tools and workflows
+   * Build a professional GitHub portfolio
+   * Continuously improve through hands-on projects
+
+### Connect with me
 * [LinkedIn](https://my.linkedin.com/in/moovinaa-mohgan)
 * [LeetCode Profile](https://leetcode.com/u/Moovinaa/)
